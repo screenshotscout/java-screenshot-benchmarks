@@ -1,0 +1,13 @@
+.cache
+.local-browser
+.git
+manual-screenshots
+runs
+target
+.env
+.env.*
+*.log
+*.png
+*.tar
+*.tar.*
+*.tgz

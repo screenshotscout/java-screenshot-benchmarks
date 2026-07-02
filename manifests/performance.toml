@@ -1,0 +1,16 @@
+[performance]
+url = "https://screenshotscout.com/"
+# Used only when running with: --kind selector
+selector = "#pricing"
+runs = 20
+warmups = 2
+viewport_width = 1920
+viewport_height = 1080
+timeout_seconds = 120
+
+tools = [
+  "playwright",
+  "selenium",
+  "jvppeteer",
+  "screenshot_scout",
+]
